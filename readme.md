@@ -35,8 +35,8 @@ Stable release archive: https://github.com/Bush2021/edge_installer/releases
 
 | Architecture | Version | Size | SHA-256 | Download |
 |--------------|---------|------|---------|----------|
-| **x86** | `109.0.1518.140` | 122.56 MB | `2b48ce3b304b7b9a...` | [Download](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/d87a3bbd-7fe5-4ec3-b806-293cca78b363?P1=1796212625&P2=404&P3=2&P4=ZlRwjHcrb6Lf0%2fhy8tokNmPKgLogQE8Eru1kYSMyxS0ll0FHow9lkU%2bULrP79emIG%2btJ060y0JHjT3DYXr8d8g%3d%3d) |
-| **x64** | `109.0.1518.140` | 134.18 MB | `70d496873a0a1ca1...` | [Download](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/0c4084f3-1bed-4246-b8ed-206ccbe60e3c?P1=1796212625&P2=404&P3=2&P4=VFykwJD%2bCqnsCUp59SVsDLClfYQjceY%2fBk%2byccW7KUvb4MvWdSZYhBlUhIEflliLskma%2fbic0idaGX22sD2J3Q%3d%3d) |
+| **x86** | `109.0.1518.140` | 122.56 MB | `2b48ce3b304b7b9a...` | [Download](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/d87a3bbd-7fe5-4ec3-b806-293cca78b363?P1=1796586394&P2=404&P3=2&P4=Csbz7n8w64GqYeW5CjiRVaqqzvM5rb1NANJOOjhjACMHcFFkJEPVm%2fn%2fPHLOXhSKQswurq6ZmDfXojyiieycAg%3d%3d) |
+| **x64** | `109.0.1518.140` | 134.18 MB | `70d496873a0a1ca1...` | [Download](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/0c4084f3-1bed-4246-b8ed-206ccbe60e3c?P1=1796586394&P2=404&P3=2&P4=Ct8rqtG6sIuLpM6Nqaobqa%2bnYZy1n3zswyleJZEMusAe6A%2fWc2N3s%2fhsex%2fgrODPCb%2b4esRttgmijLtCX1UOXg%3d%3d) |
 | **ARM64** | `109.0.1518.140` | 132.08 MB | `5de04fdc41cdbac6...` | [Download](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/630083c1-24b5-4545-9b0b-0f35a727bf89?P1=1796245395&P2=404&P3=2&P4=YScdk%2blfrVTjyGBfO2mie6KH1V5cfN3bobE6%2bY8sGdFgXVde2sjtGfWe4vCYExLEqnMY7LvhSIscy%2f08JbsqEg%3d%3d) |
 
 <details>
