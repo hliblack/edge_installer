@@ -73,7 +73,7 @@
     },
     "msedge-dev-win-x86": {
         "file_name": "MicrosoftEdge_X86_160.0.4435.0.exe",
-        "url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/55a10276-c3f2-44b6-8538-ca82791cd155?P1=1796818062&P2=404&P3=2&P4=B9RoRksb9iUo8sWWlISglUAY80yoDqtyriKV7ivBAaxKhCNKSfoe7MfU0TFX7EMLlVy6Iy12hl%2b%2bsNu5LAgdTg%3d%3d",
+        "url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/55a10276-c3f2-44b6-8538-ca82791cd155?P1=1797173924&P2=404&P3=2&P4=BNbqB7unyFFBwVSb3zerkmNaMWHz2bPhKvjKDgQfn0PbjLdvHH9K0tNBUJIxdmrYylzhge5IlcyGafoan%2bAmqw%3d%3d",
         "size_in_bytes": 243536776,
         "Sha1": "sOS7oZHQcU8fKYLQB/VvBPxGKbs=",
         "Sha256": "48ea6a94c72d33e031ba26d0c782bb6624de701d2e4eeca315ceea2c3df70acf",
@@ -81,7 +81,7 @@
     },
     "msedge-dev-win-x64": {
         "file_name": "MicrosoftEdge_X64_160.0.4435.0.exe",
-        "url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/d11dbd12-56d5-4b7a-8c3b-3750571f43f5?P1=1796818062&P2=404&P3=2&P4=IpXeHDLisE8%2bCoEEtKn6PInnA5dCNGnoSEFlLO6MZxOJciWQvf1kCrh9pMucm3%2fbvbIC9lizQSHbubaTEkypLg%3d%3d",
+        "url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/d11dbd12-56d5-4b7a-8c3b-3750571f43f5?P1=1797173925&P2=404&P3=2&P4=gGQnECpQN4mM7ImZwRovCOZMdgtZxbhtY2fMma7wV1A9HyH%2fUf8jsxUjgu3vv3Aef6PQLdSXmLbTmnyYL29A8w%3d%3d",
         "size_in_bytes": 287035784,
         "Sha1": "z5UYHC8yMY6PzC6wQy+nuLEN3OM=",
         "Sha256": "056b01ff7931944c81f7240ad5fdabc8d7ed5d0f49214ea06a03142b17805ce4",
@@ -89,7 +89,7 @@
     },
     "msedge-dev-win-ARM64": {
         "file_name": "MicrosoftEdge_ARM64_160.0.4435.0.exe",
-        "url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/d796beff-6dd2-40cf-9d76-1f063970e54c?P1=1796818062&P2=404&P3=2&P4=AxxnI5qyVJHhssTr5Pb33j2AMbVuxTx3kxzCoV5kJeraipnPS77q6OlxvgRRBg8ywNnU1iy%2fGUhlJ4eEIvp8bw%3d%3d",
+        "url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/d796beff-6dd2-40cf-9d76-1f063970e54c?P1=1797173925&P2=404&P3=2&P4=A607AQjWYcy5NDd7x2oVCKnTx9KuYaAwxNo33qoAut17ukCk5sBdb0oCUbCBTSMYwwrGOIyR3avlQTVVzkKM%2fA%3d%3d",
         "size_in_bytes": 276042120,
         "Sha1": "5pBArEwhaahVfDnxd9hIUhxUgN4=",
         "Sha256": "542cb207a51cc9761b80e6362fd30c1c2a731029aac80f028fb71a06b2c2cfae",
