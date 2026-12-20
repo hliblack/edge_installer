@@ -74,7 +74,7 @@ e28d5aced52016df826c06ca2ee2b126fa6c490576251c9f39a8202e682f3a32  MicrosoftEdge_
 | Architecture | Version | Size | SHA-256 | Download |
 |--------------|---------|------|---------|----------|
 | **x86** | `161.0.4465.0` | 235.08 MB | `62fcdea96dff6fe7...` | [Download](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/511c9d0f-70c5-467c-9852-03d5544f2262?P1=1798069255&P2=404&P3=2&P4=K5Dqo7JKWi%2beuI%2bgLkmaNccLKRuLRQ2RAjH%2fsknc%2b4K9bfeuUmZHmpNTIoEFPjOSAs%2bbYOff1h0N0%2bG0o1QeNQ%3d%3d) |
-| **x64** | `161.0.4465.0` | 276.79 MB | `9750e8043fa7dcd1...` | [Download](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/7ce0cbe2-1052-4809-9ce3-f6f71f34c451?P1=1798047783&P2=404&P3=2&P4=WCjdf1pN6WjaXXIZ34d8RmCL%2fUYO9Y%2bmKN1%2bT6xLsoKFHUuBcwbSuhsna9q%2f%2fn%2bmIZqT4ODl%2bQeZY4QD7IFvyQ%3d%3d) |
+| **x64** | `161.0.4465.0` | 276.79 MB | `9750e8043fa7dcd1...` | [Download](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/7ce0cbe2-1052-4809-9ce3-f6f71f34c451?P1=1798395056&P2=404&P3=2&P4=AnanEY9mIeuVmlvlH%2f8K%2bd%2fyZ4pFKrbNeK0HgU6HnJLqweFyI76VdFTpe8O5DWMGNlcN15IcqJCrwp4RD2ftaQ%3d%3d) |
 | **ARM64** | `161.0.4465.0` | 263.51 MB | `207976a9839a6b4f...` | [Download](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/0c397f53-c59b-4d40-a2e8-d4f13fdde4c9?P1=1798085339&P2=404&P3=2&P4=YrMep%2f8thcHCsOcc6PmoTbcy%2fb%2byd1a6JrhLs1j33ACZZlsbI5HYVGZYIJNvPoDXA8VAH36gr7iYKBC4QmAE%2bQ%3d%3d) |
 
 <details>
